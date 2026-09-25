@@ -1,0 +1,2 @@
+include examples/submission_template.py
+include UPSTREAM.json
